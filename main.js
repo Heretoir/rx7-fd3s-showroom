@@ -645,6 +645,8 @@ function renderLoop() {
   controls.update();
   renderer.render(scene, camera);
 }
+renderLoop();
+
 // Yükleme ekranının hiçbir koşulda sonsuza kadar takılı kalmaması için güvenlik kilidi
 setTimeout(() => {
   if (loaderEl && !loaderEl.classList.contains('hidden')) {
