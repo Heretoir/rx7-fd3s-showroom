@@ -645,3 +645,11 @@ function renderLoop() {
   controls.update();
   renderer.render(scene, camera);
 }
+// Yükleme ekranının hiçbir koşulda sonsuza kadar takılı kalmaması için güvenlik kilidi
+setTimeout(() => {
+  if (loaderEl && !loaderEl.classList.contains('hidden')) {
+    loaderProgress.style.width = '100%';
+    loaderStatus.textContent = 'SHOWROOM READY';
+    loaderEl.classList.add('hidden');
+  }
+}, 3500);
