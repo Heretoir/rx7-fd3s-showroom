@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RX-7 // FD3S — Y2K Rotary Atelier</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader" class="loader-screen">
+    <div class="loader-inner">
+      <div class="loader-code">FD3S // Y2K SHOWROOM</div>
+      <div id="loader-status">LOADING 3D CHASSIS &amp; GALLERY...</div>
+      <div class="loader-bar"><div id="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-nav">
+    <a href="#top" class="brand-mark">
+      <span class="brand-title">RX-7 // FD3S</span>
+      <span class="brand-tag">Y2K ROTARY ATELIER</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#studio" data-section="studio" class="active">CONFIGURATOR</a>
+      <a href="#about" data-section="about">ABOUT</a>
+      <a href="#gallery" data-section="gallery">ARCHIVE</a>
+      <a href="#commission" data-section="commission" class="nav-cta">INQUIRE</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Section 1: Interactive 3D Showroom Hero -->
+    <section id="studio" class="showroom-section">
+      <div id="canvas-wrap"></div>
+      <div class="hero-vignette"></div>
+
+      <div class="hero-copy">
+        <div class="eyebrow">2000s CYBER-AERO // 13B-REW TWIN-TURBO</div>
+        <h1>SCULPTED FOR<br />MIDNIGHT ASPHALT.</h1>
+        <p>
+          Hand-tuned FD3S commissions finished in mirror-clear Y2K coatings,
+          bespoke cabin textiles, and precision chassis dynamics.
+        </p>
+        <div class="hero-actions">
+          <a href="#commission" class="btn-primary">RESERVE COMMISSION</a>
+          <a href="#about" class="btn-ghost">BRAND STORY ↓</a>
+        </div>
+      </div>
+
+      <!-- Bottom Left Camera Angles -->
+      <div class="cam-dock glass">
+        <button class="cam-btn active" data-cam="hero">Studio</button>
+        <button class="cam-btn" data-cam="front">Front / Lamps</button>
+        <button class="cam-btn" data-cam="cockpit">Cabin</button>
+        <button class="cam-btn" data-cam="wheel">Wheel &amp; Arch</button>
+        <button class="cam-btn" data-cam="rear">Rear Aero</button>
+      </div>
+
+      <!-- Right Configurator Panel -->
+      <aside class="config-drawer glass">
+        <div class="drawer-top">
+          <span>SPEC CONFIGURATOR</span>
+          <button id="collapse-drawer" title="Toggle Panel">–</button>
+        </div>
+
+        <div id="drawer-content">
+          <div class="ctrl-block">
+            <div class="ctrl-label">01 // GLOSS CLEARCOAT FINISH</div>
+            <div class="swatch-row" id="paint-swatches">
+              <button class="swatch active" data-name="Mirror Crimson" data-color="#8f0d22" data-rough="0.06" data-metal="0.65" style="background:linear-gradient(135deg,#c91836,#4a040f)" title="Mirror Crimson"></button>
+              <button class="swatch" data-name="Y2K Cyber Turquoise" data-color="#00e5ff" data-rough="0.05" data-metal="0.72" style="background:linear-gradient(135deg,#67f9ff,#007d8c)" title="Y2K Cyber Turquoise"></button>
+              <button class="swatch" data-name="Obsidian Gloss" data-color="#0b0e14" data-rough="0.04" data-metal="0.82" style="background:linear-gradient(135deg,#2a3140,#040507)" title="Obsidian Gloss"></button>
+              <button class="swatch" data-name="Liquid Pearl White" data-color="#f8fafc" data-rough="0.07" data-metal="0.48" style="background:linear-gradient(135deg,#ffffff,#cbd5e1)" title="Liquid Pearl White"></button>
+              <button class="swatch" data-name="Tokyo Neon Pink" data-color="#ff3b9a" data-rough="0.06" data-metal="0.68" style="background:linear-gradient(135deg,#ff85c0,#a80c58)" title="Tokyo Neon Pink"></button>
+              <button class="swatch" data-name="Millennium Violet" data-color="#8b5cf6" data-rough="0.06" data-metal="0.70" style="background:linear-gradient(135deg,#c4b5fd,#4c1d95)" title="Millennium Violet"></button>
+              <button class="swatch" data-name="Chrome Cobalt" data-color="#1d4ed8" data-rough="0.05" data-metal="0.78" style="background:linear-gradient(135deg,#60a5fa,#1e3a8a)" title="Chrome Cobalt"></button>
+              <button class="swatch" data-name="Hyper Mint Y2K" data-color="#10b981" data-rough="0.06" data-metal="0.66" style="background:linear-gradient(135deg,#6ee7b7,#065f46)" title="Hyper Mint Y2K"></button>
+            </div>
+            <div id="paint-readout" class="readout">Mirror Crimson</div>
+          </div>
+
+          <div class="ctrl-block">
+            <div class="ctrl-label">02 // INTERIOR FABRIC &amp; TRIM</div>
+            <div class="pill-row" id="fabric-pills">
+              <button class="pill active" data-fabric="alcantara" data-fname="Alcantara">Alcantara</button>
+              <button class="pill" data-fabric="leather" data-fname="Perforated Leather">Perforated Leather</button>
+              <button class="pill" data-fabric="y2kgrid" data-fname="Y2K Grid Weave">Y2K Grid Weave</button>
+            </div>
+            <div class="swatch-row trim-row" id="trim-swatches">
+              <button class="swatch sm active" data-trim="#16181d" data-tname="Charcoal" style="background:#16181d" title="Charcoal"></button>
+              <button class="swatch sm" data-trim="#6b1120" data-tname="Crimson Weave" style="background:#6b1120" title="Crimson Weave"></button>
+              <button class="swatch sm" data-trim="#0891b2" data-tname="Turquoise Weave" style="background:#0891b2" title="Turquoise Weave"></button>
+              <button class="swatch sm" data-trim="#7e22ce" data-tname="Violet Weave" style="background:#7e22ce" title="Violet Weave"></button>
+              <button class="swatch sm" data-trim="#be185d" data-tname="Rose Weave" style="background:#be185d" title="Rose Weave"></button>
+            </div>
+          </div>
+
+          <div class="ctrl-block">
+            <div class="ctrl-label">03 // WHEEL LIGHT COLOR &amp; MODES</div>
+            <div class="swatch-row trim-row" id="wheel-color-swatches">
+              <button class="swatch sm active" data-wcolor="#00f0ff" data-wname="Cyber Cyan" style="background:#00f0ff" title="Cyber Cyan"></button>
+              <button class="swatch sm" data-wcolor="#ff2a85" data-wname="Neon Pink" style="background:#ff2a85" title="Neon Pink"></button>
+              <button class="swatch sm" data-wcolor="#ff2442" data-wname="Crimson Glow" style="background:#ff2442" title="Crimson Glow"></button>
+              <button class="swatch sm" data-wcolor="#a855f7" data-wname="Violet Glow" style="background:#a855f7" title="Violet Glow"></button>
+              <button class="swatch sm" data-wcolor="#facc15" data-wname="Y2K Gold" style="background:#facc15" title="Y2K Gold"></button>
+            </div>
+            <div class="pill-row" style="margin-top:8px;">
+              <button class="pill active" id="toggle-accent">Wheel Accent: ON</button>
+              <button class="pill active" id="toggle-glow">Wheel Glow: ON</button>
+              <button class="pill" id="toggle-wire">Wireframe</button>
+              <button class="pill active" id="toggle-spin">Spin: ON</button>
+            </div>
+          </div>
+
+          <div class="ctrl-block">
+            <div class="ctrl-label">04 // MESH INSPECTOR</div>
+            <button class="pill wide" id="log-meshes">Print Mesh Names to Console</button>
+            <div id="mesh-info" class="subnote">Analyzing model parts...</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Section 2: About the Brand -->
+    <section id="about" class="editorial-section about-band">
+      <div class="editorial-grid">
+        <div class="editorial-text">
+          <div class="eyebrow">ABOUT THE ATELIER</div>
+          <h2>BUILT BETWEEN TURN-OF-THE-CENTURY FUTURISM AND MODERN PRECISION.</h2>
+          <p>
+            Founded for drivers who treat an FD3S as living sculpture rather than a commodity,
+            our atelier pairs late-1990s / early-2000s rotary obsession with contemporary
+            aerodynamic calibration, multi-stage wet-sanded clearcoats, and tactile cabin craft.
+          </p>
+          <p>
+            Every build begins with a stripped chassis inspection, sequential twin-rotor tuning,
+            and a bespoke material brief tailored to how you actually drive—from quiet night
+            cruises to mountain passes.
+          </p>
+
+          <div class="metrics-strip">
+            <div>
+              <strong>540+ WHP</strong>
+              <span>TWIN-SEQUENTIAL SPEC</span>
+            </div>
+            <div>
+              <strong>1,240 KG</strong>
+              <span>TARGET CURB WEIGHT</span>
+            </div>
+            <div>
+              <strong>08 / YR</strong>
+              <span>HAND-BUILT ALLOCATIONS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="editorial-bleed-media">
+          <div id="about-shot-slot" class="bleed-frame"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Integrated Screenshot Showcase -->
+    <section id="gallery" class="editorial-section gallery-band">
+      <div class="section-head-row">
+        <div>
+          <div class="eyebrow">BUILD ARCHIVE &amp; VISUAL STUDIES</div>
+          <h2>EXPERIENCE THE MACHINE IN MOTION.</h2>
+        </div>
+        <p class="section-lead">
+          Captured directly from our studio builds and road test sessions—blended into
+          the dark frame without boxing them into rigid cards.
+        </p>
+      </div>
+
+      <div id="repo-gallery-stream" class="gallery-stream"></div>
+    </section>
+
+    <!-- Section 4: Sales / Commission Inquiry -->
+    <section id="commission" class="editorial-section commission-band">
+      <div class="commission-box">
+        <div class="eyebrow">PRIVATE ALLOCATION &amp; CUSTOMIZATION</div>
+        <h2>COMMISSION YOUR RX-7 FD3S.</h2>
+        <p>
+          Your active configurator selections sync directly below. Our build directors
+          prepare a full mechanical spec sheet, timeline, and turnkey pricing proposal.
+        </p>
+        <form id="inquiry-form" class="inquiry-form">
+          <input type="text" id="client-name" placeholder="Your Name" required />
+          <input type="email" id="client-email" placeholder="Email Address" required />
+          <input type="text" id="client-spec" placeholder="Preferred Spec" />
+          <button type="submit" class="btn-primary">REQUEST SPEC &amp; QUOTE</button>
+        </form>
+        <div id="inquiry-feedback" class="feedback"></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
